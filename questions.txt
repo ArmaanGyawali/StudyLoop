@@ -1,0 +1,10 @@
+0|MC|Simplify: 2³ - 12 ÷ (9 - 5)|2|3|5|8|12
+0|MC|Simplify: 3 × 8 + 5 × 2|3|24|28|34|58
+1|MC|Which quantity belongs to dynamics rather than kinematics?|3|Velocity|Acceleration|Force
+1|TF|Newton's first law is also called the law of inertia.|1
+2|MC|Which Java type represents text?|2|Integer|String|Boolean
+2|MC|Where can a local variable be declared?|1|Inside a method|As a class field|As a package name
+3|MC|Where is an object's state stored?|2|Loops|Fields|Conditions
+3|MC|Which OOP principle protects internal data?|3|Inheritance|Polymorphism|Encapsulation
+4|MC|What is 15 / 12 in Python?|2|1|1.25|1.5|3
+4|TF|In Python 3, 15 // 12 equals 1.25.|2

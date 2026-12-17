@@ -1,0 +1,5 @@
+*.class
+results.txt
+revision.txt
+.DS_Store
+.vscode/
