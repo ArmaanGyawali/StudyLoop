@@ -1,10 +1,10 @@
+
 public abstract class Question {
 
     //holds queestion text, topic number and answer options
-
     private String questionText;
     private int topicNumber;
-    private String [] answerChoices;
+    private String[] answerChoices;
 
     public Question(String questionText, int topicNumber, String[] answerChoices) {
         this.questionText = questionText;
@@ -12,18 +12,20 @@ public abstract class Question {
         this.answerChoices = new String[answerChoices.length];
 
         //to make new array to external changes don't mess up choices
-
-        for (int i=0; i< answerChoices.length; i++) {
+        for (int i = 0; i < answerChoices.length; i++) {
             this.answerChoices[i] = answerChoices[i];
         }
     }
+
     public String getQuestionText() {
         return questionText;
     }
+
     public int getTopicNumber() {
         return topicNumber;
 
     }
+
     public int getOptionCount() {
         return answerChoices.length;
 
@@ -34,9 +36,8 @@ public abstract class Question {
         return answerChoices[optionNumber - 1];
 
     }
-    
+
     // child class needs to write how to check answer 
-    
     public abstract boolean checkAnswer(int studentChoice);
 
-} 
+}

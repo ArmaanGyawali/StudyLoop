@@ -1,3 +1,4 @@
+
 import java.io.FileNotFoundException;
 import java.util.Scanner;
 
@@ -22,7 +23,9 @@ public class Main {
             System.out.println("\nQuestion " + (quiz.getAnsweredQuestions() + 1));
 
             int studentChoice = askQuestion(question, scanner);
-            if (studentChoice == -1) return;
+            if (studentChoice == -1) {
+                return;
+            }
 
             showAnswer(quiz.submitAnswer(studentChoice));
         }
@@ -49,7 +52,9 @@ public class Main {
 
             for (int i = 0; i < remaining; i++) {
                 int studentChoice = askQuestion(quiz.getPracticeQuestion(), scanner);
-                if (studentChoice == -1) return;
+                if (studentChoice == -1) {
+                    return;
+                }
 
                 showAnswer(quiz.submitPracticeAnswer(studentChoice));
             }

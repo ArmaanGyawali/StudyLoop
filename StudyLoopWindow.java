@@ -1,3 +1,4 @@
+
 import java.awt.*;
 import java.io.IOException;
 import javax.swing.*;
@@ -5,6 +6,7 @@ import javax.swing.border.EmptyBorder;
 
 // Graphical interface only. Quiz.java still handles the quiz rules and results.
 public class StudyLoopWindow extends JPanel {
+
     private static final Color BG = new Color(0xEEF2F4);
     private static final Color WHITE = Color.WHITE;
     private static final Color INK = new Color(0x182C35);
@@ -228,7 +230,9 @@ public class StudyLoopWindow extends JPanel {
     }
 
     private void chooseAnswer(int choice) {
-        if (next.isEnabled()) return;
+        if (next.isEnabled()) {
+            return;
+        }
 
         // Practice is separate from the saved quiz score.
         boolean correct;
@@ -239,7 +243,9 @@ public class StudyLoopWindow extends JPanel {
             correct = quiz.submitAnswer(choice);
             int topic = question.getTopicNumber();
             attempted[topic]++;
-            if (correct) correctAnswers[topic]++;
+            if (correct) {
+                correctAnswers[topic]++;
+            }
         }
 
         int correctOption = 0;
@@ -254,13 +260,15 @@ public class StudyLoopWindow extends JPanel {
             }
         }
 
-        feedback.setText(correct ? "Correct! Nice work." :
-                "Correct answer: " + (char) (64 + correctOption));
+        feedback.setText(correct ? "Correct! Nice work."
+                : "Correct answer: " + (char) (64 + correctOption));
         feedback.setForeground(correct ? TEAL : new Color(0xB74242));
 
         updateStats();
         if (practicing) {
-            if (practiceIndex == roundSize) next.setText("Practice results");
+            if (practiceIndex == roundSize) {
+                next.setText("Practice results");
+            }
         } else if (quiz.isFinished()) {
             saved = quiz.saveResult();
             next.setText("View results");
@@ -273,7 +281,9 @@ public class StudyLoopWindow extends JPanel {
 
     private void startPractice() {
         roundSize = quiz.getWrongCount();
-        if (roundSize == 0) return;
+        if (roundSize == 0) {
+            return;
+        }
         roundNumber++;
         practicing = true;
         practiceIndex = 0;
