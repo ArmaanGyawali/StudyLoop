@@ -73,6 +73,9 @@ Make sure JDK 21 is installed.
 1. Download or clone the repository.
 2. Open the project folder in IntelliJ IDEA.
 3. Make sure questions.txt is in the project root folder.
+   To run in IntelliJ IDEA
+5. Open Main.java and click the green Run ▶ button for the console version.
+6. Alternatively, open StudyLoopWindow.java and click the green Run ▶ button for the graphical version.
 
 To run the application using the terminal:
 
